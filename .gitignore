@@ -1,0 +1,16 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+.DS_Store
+
+# Signing keys and anything holding real bank messages must never be committed
+*.jks
+*.keystore
+keystore.properties
+*.apk
+*.aab
+*.db
+private/
